@@ -1,0 +1,23 @@
+Input Layer: Input image (e.g., 32x32x3)
+Conv Layer 1: 32 filters of size 3x3, followed by ReLU
+Max Pooling Layer 1: Pool size 2x2
+Conv Layer 2: 64 filters of size 3x3, followed by ReLU
+Max Pooling Layer 2: Pool size 2x2
+Flatten Layer: Converts 2D feature maps to 1D
+Fully Connected Layer 1 (Dense Layer): 128 neurons, ReLU
+Dropout Layer: Dropout rate of 0.5
+Fully Connected Layer 2 (Dense Layer): 10 neurons (for 10 classes), Softmax for classification
+
+
+
+
+Summary of CNN Layers:
+Layer	                         Function
+Convolutional (Conv)	       Extracts features using filters/kernels
+Activation (ReLU)	       Introduces non-linearity
+Pooling (Max/Average)	       Reduces spatial dimensions
+Fully Connected (Dense)	       Connects every neuron from the previous layer
+Flatten	Converts               2D/3D data into 1D
+Dropout	                       Regularization technique to prevent overfitting
+Batch Normalization	       Normalizes layer inputs to improve training stability
+Softmax	                       Converts output into class probabilities
